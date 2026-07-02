@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://synora-dev.vercel.app/sitemap.xml
